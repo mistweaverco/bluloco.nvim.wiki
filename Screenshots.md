@@ -1,7 +1,9 @@
-# bash
+# Languages
+
+## bash
 
 ![bash](assets/screenshots/languages/bash.gif)
 
-# css
+## css
 
 ![css](assets/screenshots/languages/css.gif)
